@@ -1,6 +1,6 @@
 # Notes
 ## Building with Go 1.19
-```
+```sh
 export GOPATH=$HOME/go
 mkdir -p $GOPATH/src/github.com/aptly-dev/aptly
 git clone -b lockfile https://github.com/stb-tester/aptly $GOPATH/src/github.com/aptly-dev/aptly
